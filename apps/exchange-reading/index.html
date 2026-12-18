@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8"><title>우리 사이의 책장</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">▥</span><span>우리 사이의 책장<small>OUR SHARED BOOKSHELF</small></span></a><nav><a href="#bookshelf">우리의 책장</a><a href="#timeline">함께한 시간</a></nav><span class="top-note">A little space for us <span>✳</span></span></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow"><span class="dot"></span> A BOOK CLUB FOR TWO</p><h1>책 한 권을 건네고,<br><em>마음을 나누는 시간.</em></h1><p class="intro">서로에게 건넨 책들이 차곡차곡 쌓여<br>우리만의 작은 책장이 되었습니다.</p><a class="hero-link" href="#bookshelf">우리의 책장 둘러보기 <span>↗</span></a><div class="hero-foot">한 권 한 권, 우리의 이야기가 됩니다 <span>✳</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-circle"></div><div class="art-label">A STORY<br>WE SHARE <span>✳</span></div><div class="book-stack"><i></i><i></i><i></i><i></i><i></i></div><div class="art-caption">책을 사이에 두고, 더 가까이.</div><span class="spark s1">✳</span><span class="spark s2">✳</span></div></section>
+    <section class="stats" aria-label="교환독서 기록"><div><span>OUR COLLECTION</span><strong id="count">—<small> 권</small></strong><p>함께 나눈 책</p></div><div><span>OUR FIRST PAGE</span><strong id="first">—</strong><p>우리의 첫 교환독서</p></div><div class="stats-quote">“좋은 책은 누군가와<br>나누고 싶어지니까.” <span>✳</span></div></section>
+    <section class="shelf-section" id="bookshelf"><div class="section-heading"><div><p class="eyebrow">01 / OUR BOOKSHELF</p><h2>우리의 책장 <span>✳</span></h2><p>서로에게 건넨 이야기들을 한자리에 모았어요.</p></div><div class="controls"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="제목, 작가 검색" aria-label="책 검색"></label><select id="genre" aria-label="분야 선택"><option value="">모든 분야</option></select></div></div><p class="load-note" id="load-note" role="status">책을 불러오고 있어요.</p><div class="books" id="books"></div><div class="empty" id="empty" hidden>찾으시는 책이 없어요. 다른 검색어로 살펴볼까요?</div></section>
+    <section class="timeline-section" id="timeline"><div class="section-heading"><div><p class="eyebrow">02 / OUR READING JOURNEY</p><h2>함께한 시간 <span>✳</span></h2><p>책과 함께 쌓여가는 우리의 순간들.</p></div><span class="handwritten">little moments, big stories</span></div><div class="timeline" id="timeline-list"></div></section>
+  </main><footer><a class="brand footer-brand" href="#top"><span class="brand-mark">▥</span><span>우리 사이의 책장<small>OUR SHARED BOOKSHELF</small></span></a><p>서로의 세계를 한 페이지씩 읽어가는 중.</p><span>MADE FOR OUR STORIES ✳</span></footer>
+  <dialog id="detail" aria-labelledby="detail-title"><button class="close" id="close" aria-label="닫기">×</button><div id="detail-content"></div></dialog>
+  <script src="app.js" defer></script>
+</body></html>

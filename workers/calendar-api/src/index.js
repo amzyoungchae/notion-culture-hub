@@ -36,6 +36,15 @@ export default {
       });
     }
 
+    if (url.pathname === "/api/exchange-books") {
+      try {
+        const pages = await queryAllPagesFromDataSource(env, env.BOOK_DATA_SOURCE_ID);
+        return json(pages.map(normalizeExchangeBook).filter((book) => book.date && book.title));
+      } catch (error) {
+        return json({ ok: false, error: "책을 불러오지 못했습니다." }, 500);
+      }
+    }
+
     if (url.pathname === "/api/calendar") {
     try {
         const start = url.searchParams.get("start");
@@ -164,6 +173,18 @@ function normalizeBook(page) {
     url: page.url,
     color: "#22c55e",
     imageUrl: getUrlValue(props["책표지"]),
+  };
+}
+
+function normalizeExchangeBook(page) {
+  const p = page.properties || {};
+  const text = (prop) => (prop?.rich_text || []).map((part) => part.plain_text).join("").trim();
+  return {
+    id: page.id.replaceAll("-", ""), title: getTitleText(p["제목"]),
+    date: getDateStart(p["교환독서 날짜"]), author: text(p["작가"]),
+    cover: getUrlValue(p["책표지"]), genre: p["분야"]?.select?.name || "",
+    summary: text(p["줄거리"]), keywords: text(p["키워드"]), url: page.url,
+    review1: text(p["나의 감상"]), review2: text(p["친구의 감상"]),
   };
 }
 

@@ -9,3 +9,6 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+# Local Notion data snapshot
+apps/exchange-reading/books.json

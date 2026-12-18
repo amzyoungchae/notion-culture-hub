@@ -2,3 +2,11 @@ name = "notion-calendar-api-new"
 main = "src/index.js"
 compatibility_date = "2026-04-30"
 workers_dev = true
+
+[vars]
+BOOK_DATA_SOURCE_ID = "304db016-03cb-816f-8740-000b2c70de88"
+ESCAPE_ROOM_DATA_SOURCE_ID = "329db016-03cb-81d8-839f-000b65b5d1bb"
+EXHIBITION_DATA_SOURCE_ID = "305db016-03cb-81da-93ae-000baea29958"
+MOVIE_DATA_SOURCE_ID = "322db016-03cb-811a-8d65-000bfd8107ab"
+NOTION_VERSION = "2025-09-03"
+PERFORMANCE_DATA_SOURCE_ID = "326db016-03cb-812d-b899-000b074f8bab"

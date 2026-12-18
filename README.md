@@ -31,6 +31,7 @@ Notion에 흩어져 있는 영화, 도서, 공연, 전시, 방탈출 기록을 �
 | 공연 DB 자동 입력 | KOPIS API로 공연 정보를 검색하고 Notion 공연 DB에 저장 | [Performance README](./workers/performance-automation/README.md) |
 | 전시 DB 자동 입력 | 한눈에보는문화정보조회서비스 API로 전시 정보를 검색하고 Notion 전시 DB에 저장 | [Exhibition README](./workers/exhibition-automation/README.md) |
 | 도서 하이라이트 캡처 | 사진에서 문장을 추출해 기존 책과 연결하고 Notion에 저장 | [Highlight Capture README](./apps/highlight-capture/README.md) |
+| 교환독서 책장 | 교환한 책과 날짜, 두 사람의 감상을 둘러보는 책장 | [Exchange Reading README](./apps/exchange-reading/README.md) |
 
 
 ## 주요 기능
